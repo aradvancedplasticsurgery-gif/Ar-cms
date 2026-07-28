@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<meta name="robots" content="noindex,nofollow">
+
+<title>Backup Manager | A.R. Plastic Surgery CMS</title>
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin">
+
+<aside class="sidebar">
+
+<div class="sidebar-header">
+
+<h2>A.R. Plastic Surgery</h2>
+
+<p>Premium CMS</p>
+
+</div>
+
+<nav class="sidebar-menu">
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="content.html">Website Content</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="media.html">Media Library</a></li>
+<li><a href="appointments.html">Appointments</a></li>
+<li><a href="analytics.html">Analytics</a></li>
+<li><a class="active" href="backup.html">Backup Manager</a></li>
+<li><a href="settings.html">Settings</a></li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<h1 class="page-title">
+
+Backup & Restore
+
+</h1>
+
+</header>
+
+<section class="dashboard-grid">
+
+<div class="stat-card">
+
+<h3>Last Backup</h3>
+
+<h2 id="lastBackup">
+
+Never
+
+</h2>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Total Backups</h3>
+
+<h2 id="backupCount">
+
+0
+
+</h2>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Backup Status</h3>
+
+<h2 id="backupStatus">
+
+Ready
+
+</h2>
+
+</div>
+
+</section>
+
+<section class="editor-card">
+
+<h2 class="editor-title">
+
+Backup Actions
+
+</h2>
+
+<button
+id="createBackup"
+class="btn btn-primary">
+
+Create Backup
+
+</button>
+
+<button
+id="downloadBackup"
+class="btn btn-secondary">
+
+Download JSON
+
+</button>
+
+<button
+id="restoreBackup"
+class="btn btn-warning">
+
+Restore Backup
+
+</button>
+
+<input
+id="restoreFile"
+type="file"
+accept=".json"
+hidden>
+
+</section>
+
+<section class="editor-card">
+
+<h2 class="editor-title">
+
+Backup History
+
+</h2>
+
+<table class="table">
+
+<thead>
+
+<tr>
+
+<th>Date</th>
+
+<th>Collections</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="backupTable">
+
+<tr>
+
+<td colspan="3">
+
+No backups available
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+
+</div>
+
+<script
+type="module"
+src="../js/backup.js"></script>
+
+</body>
+
+</html>

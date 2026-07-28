@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<meta name="robots" content="noindex,nofollow">
+
+<title>Media Library | A.R. Plastic Surgery CMS</title>
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin">
+
+<aside class="sidebar">
+
+<div class="sidebar-header">
+
+<h2>A.R. Plastic Surgery</h2>
+
+<p>Premium CMS</p>
+
+</div>
+
+<nav class="sidebar-menu">
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="content.html">Website Content</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a class="active" href="media.html">Media Library</a></li>
+<li><a href="appointments.html">Appointments</a></li>
+<li><a href="settings.html">Settings</a></li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<h1 class="page-title">
+
+Media Library
+
+</h1>
+
+</header>
+
+<section class="content">
+
+<div class="editor-card">
+
+<h2 class="editor-title">
+
+Upload Files
+
+</h2>
+
+<form id="mediaForm">
+
+<div class="upload-box">
+
+<input
+id="mediaFiles"
+type="file"
+multiple
+accept="image/*,.pdf">
+
+<h3>
+
+Choose Files
+
+</h3>
+
+<p>
+
+Images or PDF documents
+
+</p>
+
+</div>
+
+<br>
+
+<button
+class="btn btn-primary"
+type="submit">
+
+Upload
+
+</button>
+
+</form>
+
+</div>
+
+<div class="editor-card">
+
+<h2 class="editor-title">
+
+Media Library
+
+</h2>
+
+<div class="search-box">
+
+<input
+id="mediaSearch"
+placeholder="Search media...">
+
+</div>
+
+<div
+id="mediaGrid"
+class="media-grid">
+
+Loading...
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<script
+type="module"
+src="../js/media.js"></script>
+
+</body>
+
+</html>

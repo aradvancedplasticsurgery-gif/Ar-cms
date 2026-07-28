@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<meta name="robots"
+content="noindex,nofollow">
+
+<title>Activity Logs | A.R. Plastic Surgery CMS</title>
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin">
+
+<aside class="sidebar">
+
+<div class="sidebar-header">
+
+<h2>A.R. Plastic Surgery</h2>
+
+<p>Premium CMS</p>
+
+</div>
+
+<nav class="sidebar-menu">
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="appointments.html">Appointments</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="media.html">Media Library</a></li>
+<li><a href="analytics.html">Analytics</a></li>
+<li><a href="backup.html">Backup</a></li>
+<li><a href="users.html">Users</a></li>
+<li><a class="active" href="activity.html">Activity Logs</a></li>
+<li><a href="settings.html">Settings</a></li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<h1>
+
+System Activity Logs
+
+</h1>
+
+</header>
+
+<section class="editor-card">
+
+<h2>
+
+Filters
+
+</h2>
+
+<div class="form-grid">
+
+<input
+id="searchLog"
+class="form-control"
+placeholder="Search activity...">
+
+<select
+id="typeFilter"
+class="form-control">
+
+<option value="">
+
+All Activities
+
+</option>
+
+<option value="login">
+
+Login
+
+</option>
+
+<option value="appointment">
+
+Appointment
+
+</option>
+
+<option value="blog">
+
+Blog
+
+</option>
+
+<option value="gallery">
+
+Gallery
+
+</option>
+
+<option value="media">
+
+Media
+
+</option>
+
+<option value="settings">
+
+Settings
+
+</option>
+
+<option value="user">
+
+User
+
+</option>
+
+</select>
+
+<input
+id="dateFilter"
+type="date"
+class="form-control">
+
+</div>
+
+</section>
+
+<section class="editor-card">
+
+<h2>
+
+Activity History
+
+</h2>
+
+<table class="table">
+
+<thead>
+
+<tr>
+
+<th>Date & Time</th>
+
+<th>User</th>
+
+<th>Activity</th>
+
+<th>Module</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="activityTable">
+
+<tr>
+
+<td colspan="5">
+
+Loading activity...
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="editor-card">
+
+<h2>
+
+Export
+
+</h2>
+
+<button
+id="exportExcel"
+class="btn btn-primary">
+
+Export Excel
+
+</button>
+
+<button
+id="exportPDF"
+class="btn btn-secondary">
+
+Export PDF
+
+</button>
+
+</section>
+
+</main>
+
+</div>
+
+<script
+type="module"
+src="../js/activity.js"></script>
+
+</body>
+
+</html>

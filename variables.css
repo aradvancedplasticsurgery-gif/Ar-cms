@@ -1,0 +1,154 @@
+/* ==========================================
+   A.R. Plastic Surgery
+   Global Design Variables
+   Version 1.0
+========================================== */
+
+:root{
+
+/* Brand Colours */
+
+--primary:#0F2747;
+--primary-dark:#081A31;
+--secondary:#143B6B;
+
+--gold:#C9A34A;
+--gold-light:#E3C878;
+--gold-dark:#9B7730;
+
+--white:#FFFFFF;
+--off-white:#F7F9FC;
+
+--background:#F3F6FB;
+
+--surface:#FFFFFF;
+
+--glass:rgba(255,255,255,.15);
+
+--border:#E5EAF2;
+
+--text:#17202A;
+--text-light:#6B7280;
+
+--success:#16A34A;
+--warning:#F59E0B;
+--danger:#DC2626;
+--info:#2563EB;
+
+/* Fonts */
+
+--font-primary:
+"Poppins",
+"Segoe UI",
+sans-serif;
+
+--font-heading:
+"Playfair Display",
+serif;
+
+/* Font Sizes */
+
+--fs-xs:.75rem;
+--fs-sm:.875rem;
+--fs-md:1rem;
+--fs-lg:1.125rem;
+--fs-xl:1.25rem;
+--fs-2xl:1.5rem;
+--fs-3xl:2rem;
+--fs-4xl:2.8rem;
+--fs-5xl:3.5rem;
+
+/* Font Weight */
+
+--fw-light:300;
+--fw-normal:400;
+--fw-medium:500;
+--fw-semibold:600;
+--fw-bold:700;
+--fw-black:800;
+
+/* Spacing */
+
+--space-4:4px;
+--space-8:8px;
+--space-12:12px;
+--space-16:16px;
+--space-20:20px;
+--space-24:24px;
+--space-32:32px;
+--space-40:40px;
+--space-48:48px;
+--space-64:64px;
+--space-80:80px;
+
+/* Radius */
+
+--radius-sm:8px;
+--radius-md:14px;
+--radius-lg:20px;
+--radius-xl:30px;
+--radius-round:999px;
+
+/* Shadows */
+
+--shadow-sm:
+0 4px 10px rgba(0,0,0,.05);
+
+--shadow-md:
+0 12px 25px rgba(0,0,0,.08);
+
+--shadow-lg:
+0 20px 45px rgba(0,0,0,.12);
+
+--shadow-xl:
+0 30px 70px rgba(0,0,0,.16);
+
+/* Glass Effect */
+
+--glass-bg:
+rgba(255,255,255,.18);
+
+--glass-border:
+rgba(255,255,255,.28);
+
+--blur:blur(18px);
+
+/* Container */
+
+--container:1280px;
+
+/* Header */
+
+--header-height:78px;
+
+/* Sidebar */
+
+--sidebar-width:280px;
+
+/* Transition */
+
+--transition:
+all .35s ease;
+
+/* Gradient */
+
+--gradient-primary:
+linear-gradient(
+135deg,
+#0F2747,
+#143B6B);
+
+--gradient-gold:
+linear-gradient(
+135deg,
+#C9A34A,
+#F1D287);
+
+/* Z-index */
+
+--z-navbar:999;
+--z-sidebar:998;
+--z-modal:9999;
+--z-loader:99999;
+
+}

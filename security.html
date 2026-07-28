@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Security Settings | A.R. Plastic Surgery CMS</title>
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin">
+
+<aside class="sidebar">
+
+<h2>A.R. Plastic Surgery</h2>
+
+<nav>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="users.html">Users</a></li>
+<li><a href="activity.html">Activity</a></li>
+<li><a class="active" href="security.html">Security</a></li>
+<li><a href="settings.html">Settings</a></li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<h1>Security Settings</h1>
+
+</header>
+
+<section class="editor-card">
+
+<h2>Authentication</h2>
+
+<label>
+
+<input
+type="checkbox"
+id="enable2FA">
+
+Enable Two-Factor Authentication
+
+</label>
+
+<br><br>
+
+<label>
+
+<input
+type="checkbox"
+id="forcePasswordChange">
+
+Force password change on next login
+
+</label>
+
+</section>
+
+<section class="editor-card">
+
+<h2>Session Settings</h2>
+
+<label>
+
+Auto Logout (Minutes)
+
+</label>
+
+<input
+id="sessionTimeout"
+type="number"
+class="form-control"
+value="30">
+
+</section>
+
+<section class="editor-card">
+
+<h2>Password Policy</h2>
+
+<label>
+
+Minimum Password Length
+
+</label>
+
+<input
+id="passwordLength"
+type="number"
+class="form-control"
+value="8">
+
+<br>
+
+<label>
+
+<input
+type="checkbox"
+id="requireUppercase">
+
+Require Uppercase Letter
+
+</label>
+
+<br>
+
+<label>
+
+<input
+type="checkbox"
+id="requireNumber">
+
+Require Number
+
+</label>
+
+<br>
+
+<label>
+
+<input
+type="checkbox"
+id="requireSpecial">
+
+Require Special Character
+
+</label>
+
+</section>
+
+<section class="editor-card">
+
+<h2>Login Protection</h2>
+
+<label>
+
+Maximum Failed Login Attempts
+
+</label>
+
+<input
+id="maxAttempts"
+type="number"
+class="form-control"
+value="5">
+
+</section>
+
+<section class="editor-card">
+
+<h2>Recent Login Activity</h2>
+
+<table class="table">
+
+<thead>
+
+<tr>
+
+<th>Date</th>
+
+<th>User</th>
+
+<th>Device</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="loginTable">
+
+<tr>
+
+<td colspan="4">
+
+Loading...
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<button
+id="saveSecurity"
+class="btn btn-primary">
+
+Save Security Settings
+
+</button>
+
+</main>
+
+</div>
+
+<script
+type="module"
+src="../js/security.js"></script>
+
+</body>
+
+</html>

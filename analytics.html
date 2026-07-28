@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<meta name="robots" content="noindex,nofollow">
+
+<title>Analytics | A.R. Plastic Surgery CMS</title>
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin">
+
+<aside class="sidebar">
+
+<div class="sidebar-header">
+
+<h2>A.R. Plastic Surgery</h2>
+
+<p>Premium CMS</p>
+
+</div>
+
+<nav class="sidebar-menu">
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="content.html">Website Content</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="media.html">Media Library</a></li>
+<li><a href="appointments.html">Appointments</a></li>
+<li><a href="analytics.html" class="active">Analytics</a></li>
+<li><a href="settings.html">Settings</a></li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<h1 class="page-title">
+
+Analytics Dashboard
+
+</h1>
+
+</header>
+
+<section class="dashboard-grid">
+
+<div class="stat-card">
+<h3>Total Visitors</h3>
+<h2 id="totalVisitors">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Appointments</h3>
+<h2 id="appointments">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Blog Posts</h3>
+<h2 id="blogs">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Gallery Images</h3>
+<h2 id="galleryImages">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Doctors</h3>
+<h2 id="doctorViews">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Contact Enquiries</h3>
+<h2 id="contacts">0</h2>
+</div>
+
+</section>
+
+<section class="editor-card">
+
+<h2 class="editor-title">
+
+Traffic Overview
+
+</h2>
+
+<canvas id="trafficChart" height="120"></canvas>
+
+</section>
+
+<section class="editor-card">
+
+<h2 class="editor-title">
+
+Top Pages
+
+</h2>
+
+<table class="table">
+
+<thead>
+
+<tr>
+
+<th>Page</th>
+
+<th>Views</th>
+
+</tr>
+
+</thead>
+
+<tbody id="pageTable">
+
+<tr>
+
+<td colspan="2">
+
+Loading...
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="editor-card">
+
+<h2 class="editor-title">
+
+Reports
+
+</h2>
+
+<button
+id="excelBtn"
+class="btn btn-primary">
+
+Export Excel
+
+</button>
+
+<button
+id="pdfBtn"
+class="btn btn-secondary">
+
+Export PDF
+
+</button>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script
+type="module"
+src="../js/analytics.js"></script>
+
+</body>
+
+</html>

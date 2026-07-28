@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<meta name="robots"
+content="noindex,nofollow">
+
+<title>Blog Editor | A.R. Plastic Surgery CMS</title>
+
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="sidebar-header">
+
+<h2>
+A.R. Plastic Surgery
+</h2>
+
+<p>
+Premium CMS
+</p>
+
+</div>
+
+<nav class="sidebar-menu">
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+
+<li><a href="blog.html" class="active">Blog</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="appointments.html">Appointments</a></li>
+
+<li><a href="settings.html">Settings</a></li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main">
+
+<header class="topbar">
+
+<h1 class="page-title">
+
+Blog Editor
+
+</h1>
+
+</header>
+
+<section class="content">
+
+<div class="editor-card">
+
+<div class="form-group">
+
+<label class="form-label">
+
+Blog Title
+
+</label>
+
+<input
+id="blogTitle"
+class="form-control"
+type="text">
+
+</div>
+
+<div class="form-group">
+
+<label class="form-label">
+
+Featured Image
+
+</label>
+
+<input
+id="featuredImage"
+type="file"
+accept="image/*">
+
+</div>
+
+<div class="form-group">
+
+<label class="form-label">
+
+Content
+
+</label>
+
+<textarea
+id="editor"
+style="min-height:500px;"
+class="form-control"></textarea>
+
+</div>
+
+<div class="form-grid">
+
+<div>
+
+<label class="form-label">
+
+SEO Title
+
+</label>
+
+<input
+id="seoTitle"
+class="form-control">
+
+</div>
+
+<div>
+
+<label class="form-label">
+
+SEO Keywords
+
+</label>
+
+<input
+id="seoKeywords"
+class="form-control">
+
+</div>
+
+</div>
+
+<div class="form-group">
+
+<label class="form-label">
+
+SEO Description
+
+</label>
+
+<textarea
+id="seoDescription"></textarea>
+
+</div>
+
+<div class="dashboard-grid">
+
+<div class="stat-card">
+
+<p>Words</p>
+
+<h2 id="wordCount">
+
+0
+
+</h2>
+
+</div>
+
+<div class="stat-card">
+
+<p>Characters</p>
+
+<h2 id="characterCount">
+
+0
+
+</h2>
+
+</div>
+
+<div class="stat-card">
+
+<p>Reading Time</p>
+
+<h2 id="readingTime">
+
+0 min
+
+</h2>
+
+</div>
+
+<div class="stat-card">
+
+<p>SEO Score</p>
+
+<h2 id="seoScore">
+
+0%
+
+</h2>
+
+</div>
+
+</div>
+
+<button
+id="saveBlog"
+class="btn btn-primary">
+
+Save Blog
+
+</button>
+
+<button
+id="publishBlog"
+class="btn btn-gold">
+
+Publish
+
+</button>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<script
+type="module"
+src="../js/blog-editor.js"></script>
+
+</body>
+
+</html>
